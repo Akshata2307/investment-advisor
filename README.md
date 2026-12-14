@@ -2,7 +2,7 @@
 
 An investment advisor for Indian investors that combines **NSE market data** and **mutual fund data** with machine learning to recommend a personalised portfolio and SIP plan.
 
-**🔗 Live app: https://investment-advisor-atharva.streamlit.app**
+**🔗 Live app: https://investment-advisor-akshata.streamlit.app**
 
 > Academic mini-project (Machine Learning / Data Science). Not SEBI-registered financial advice.
 
@@ -149,4 +149,4 @@ Projections use model-predicted returns capped at 15%. The 2021-24 bull run infl
 - Future: per-fund NAV history, LSTM forecasting, Markowitz portfolio optimisation, live data via APIs.
 
 ## Team
-Atharva Pardeshi, T.Y. AI&DS, DYPCOE Akurdi
+Akshata Biradar, T.Y. AI&DS, DYPCOE Akurdi

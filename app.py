@@ -82,7 +82,7 @@ with st.sidebar:
         st.caption("Saving is off (no MONGODB_URI in secrets). Everything still works for this session.")
         username = ""
     else:
-        username = store.clean_username(st.text_input("Username", placeholder="e.g. atharva",
+        username = store.clean_username(st.text_input("Username", placeholder="e.g. akshata",
                                                       help="No password. Same username = your saved data comes back."))
         st.caption(f"Logged in as **{username}** — profile, goals and chat are saved." if username
                    else "Enter a username to save your profile, goals and chat.")
